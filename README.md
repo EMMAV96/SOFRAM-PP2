@@ -2,7 +2,7 @@
 
 SOFRAM es un sistema de gestión integral para residencias de adultos mayores. Esta presentación de Práctica Profesionalizante II de Analista en Sistemas explica el dominio, el MVP y seis demostraciones del producto en 13 diapositivas. Usa HTML, CSS y JavaScript nativo.
 
-[Repositorio en GitHub](https://github.com/EMMAV96/SOFRAM-PP2)
+[Abrir la presentación](https://emmav96.github.io/SOFRAM-PP2/) · [Repositorio en GitHub](https://github.com/EMMAV96/SOFRAM-PP2)
 
 ## Ejecución local
 
