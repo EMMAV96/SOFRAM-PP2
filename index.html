@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>SOFRAM · Defensa PP2</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header>
+<button id="home" title="Portada">SOFRAM</button>
+<span>Defensa final · PP2</span>
+<span class="spacer">
+</span>
+<label class="pick" title="Audio o MP4 con sonido">Cargar música<input id="musicFile" type="file" accept="audio/*,video/mp4,.mp4">
+</label>
+<button id="musicBtn">▶ Música</button>
+<input id="volume" aria-label="Volumen musical" type="range" min="0" max="100" value="10">
+<button id="mute">Silenciar</button>
+<button id="theme">☾ Oscuro</button>
+<button id="full">Pantalla completa</button>
+</header>
+<main id="slide">
+</main>
+<footer>
+<button id="prev">← Anterior</button>
+<button id="next">Siguiente →</button>
+<span id="count">
+</span>
+<progress id="progress" max="13">
+</progress>
+<select id="jump" aria-label="Ir a diapositiva">
+</select>
+<span class="spacer">
+</span>
+<span id="status" role="status">
+</span>
+<button id="notes">Guion</button>
+</footer>
+<dialog id="dialog">
+<h2>Guion de exposición</h2>
+<p id="noteText">
+</p>
+<button id="close">Cerrar</button>
+</dialog>
+<audio id="music" loop>
+</audio>
+<script src="slides.js">
+</script>
+<script src="app.js">
+</script>
+</body>
+</html>

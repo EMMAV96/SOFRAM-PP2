@@ -1,0 +1,1 @@
+﻿Abrí index.html en Chrome o Edge. Conservá la carpeta completa con assets/videos. Consultá README.md para ver los controles y las instrucciones de publicación.
